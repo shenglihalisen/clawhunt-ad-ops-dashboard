@@ -1,0 +1,1102 @@
+{
+ "states": {
+  "A_full": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "spend": "¥290,788.34",
+     "impressions": "10,602,168",
+     "ctr": "2.08%",
+     "conversions": "7,979",
+     "cpa": "¥36.44",
+     "roas": "2.14"
+    },
+    "counts": {
+     "channelChips": 3,
+     "campaignChips": 6,
+     "trendSvg": 1,
+     "funnelChannels": 3,
+     "rankRows": 6,
+     "rankLossRows": 2,
+     "budgetRows": 6,
+     "budgetOver": 1,
+     "anomalyItems": 4,
+     "detailRows": 540,
+     "emptyBlocks": 0
+    },
+    "texts": {
+     "rankFirst": "新客拉新",
+     "rankFirstRoas": "0.94",
+     "anomalyFirstType": "conv",
+     "anomalyFirstTitle": "下午茶 · 信息流A · 11-15",
+     "anomalyCountText": "4 条",
+     "sortKey": "spend",
+     "sortDir": "desc"
+    },
+    "summary": "当前查看：全部渠道 · 全部计划 · 11月1日至30日",
+    "csvLines": 541,
+    "csvHead": "日期,计划,渠道,曝光,点击,花费(元),转化数,收入(元),ROAS"
+   },
+   "expected": {
+    "spend": "¥290,788.34",
+    "impressions": "10,602,168",
+    "conversions": "7,979",
+    "ctr": "2.08%",
+    "cpa": "¥36.44",
+    "roas": "2.14",
+    "rows_n": 540,
+    "csv_lines": 541,
+    "zero": false,
+    "funnel_channels": 3,
+    "loss_count": 2,
+    "rank_first_name": "新客拉新",
+    "rank_first_roas": "0.94",
+    "roas_desc_first": "品牌词",
+    "roas_asc_first": "新客拉新",
+    "budget_over": 1,
+    "budget_rows": 6,
+    "anomaly_n": 4,
+    "anomaly_first_type": "conv",
+    "rank_rows": 6,
+    "empty_blocks": 0,
+    "trend_svg": 1
+   }
+  },
+  "B_filtered": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "spend": "¥12,039.72",
+     "impressions": "267,535",
+     "ctr": "4.65%",
+     "conversions": "633",
+     "cpa": "¥19.02",
+     "roas": "4.06"
+    },
+    "counts": {
+     "channelChips": 3,
+     "campaignChips": 6,
+     "trendSvg": 1,
+     "funnelChannels": 1,
+     "rankRows": 2,
+     "rankLossRows": 0,
+     "budgetRows": 2,
+     "budgetOver": 0,
+     "anomalyItems": 0,
+     "detailRows": 30,
+     "emptyBlocks": 1
+    },
+    "texts": {
+     "rankFirst": "到店团购",
+     "rankFirstRoas": "4.78",
+     "anomalyFirstType": "",
+     "anomalyFirstTitle": "",
+     "anomalyCountText": "0 条",
+     "sortKey": "spend",
+     "sortDir": "desc"
+    },
+    "summary": "当前查看：搜索 · 到店团购、下午茶 · 11月1日至15日",
+    "csvLines": 31,
+    "csvHead": "日期,计划,渠道,曝光,点击,花费(元),转化数,收入(元),ROAS"
+   },
+   "expected": {
+    "spend": "¥12,039.72",
+    "impressions": "267,535",
+    "conversions": "633",
+    "ctr": "4.65%",
+    "cpa": "¥19.02",
+    "roas": "4.06",
+    "rows_n": 30,
+    "csv_lines": 31,
+    "zero": false,
+    "funnel_channels": 1,
+    "loss_count": 0,
+    "rank_first_name": "到店团购",
+    "rank_first_roas": "4.78",
+    "roas_desc_first": "到店团购",
+    "roas_asc_first": "下午茶",
+    "budget_over": 0,
+    "budget_rows": 2,
+    "anomaly_n": 0,
+    "anomaly_first_type": "",
+    "rank_rows": 2,
+    "empty_blocks": 1,
+    "trend_svg": 1
+   }
+  },
+  "C_empty": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "spend": "¥0.00",
+     "impressions": "0",
+     "ctr": "—",
+     "conversions": "0",
+     "cpa": "—",
+     "roas": "—"
+    },
+    "counts": {
+     "channelChips": 3,
+     "campaignChips": 6,
+     "trendSvg": 0,
+     "funnelChannels": 0,
+     "rankRows": 1,
+     "rankLossRows": 0,
+     "budgetRows": 0,
+     "budgetOver": 0,
+     "anomalyItems": 2,
+     "detailRows": 2,
+     "emptyBlocks": 4
+    },
+    "texts": {
+     "rankFirst": "",
+     "rankFirstRoas": "",
+     "anomalyFirstType": "zero",
+     "anomalyFirstTitle": "夜宵 · 信息流B · 11-20",
+     "anomalyCountText": "2 条",
+     "sortKey": "spend",
+     "sortDir": "desc"
+    },
+    "summary": "当前查看：信息流B · 夜宵 · 11月20日至21日",
+    "csvLines": 3,
+    "csvHead": "日期,计划,渠道,曝光,点击,花费(元),转化数,收入(元),ROAS"
+   },
+   "expected": {
+    "spend": "¥0.00",
+    "impressions": "0",
+    "conversions": "0",
+    "ctr": "—",
+    "cpa": "—",
+    "roas": "—",
+    "rows_n": 2,
+    "csv_lines": 3,
+    "zero": true,
+    "funnel_channels": 0,
+    "loss_count": 0,
+    "rank_first_name": "",
+    "rank_first_roas": "",
+    "roas_desc_first": "夜宵",
+    "roas_asc_first": "夜宵",
+    "budget_over": 0,
+    "budget_rows": 0,
+    "anomaly_n": 2,
+    "anomaly_first_type": "zero",
+    "rank_rows": 1,
+    "empty_blocks": 4,
+    "trend_svg": 0
+   }
+  },
+  "D_single_day": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "spend": "¥2,004.60",
+     "impressions": "73,243",
+     "ctr": "1.90%",
+     "conversions": "52",
+     "cpa": "¥38.55",
+     "roas": "3.73"
+    },
+    "counts": {
+     "channelChips": 3,
+     "campaignChips": 6,
+     "trendSvg": 1,
+     "funnelChannels": 3,
+     "rankRows": 2,
+     "rankLossRows": 0,
+     "budgetRows": 2,
+     "budgetOver": 0,
+     "anomalyItems": 0,
+     "detailRows": 6,
+     "emptyBlocks": 1
+    },
+    "texts": {
+     "rankFirst": "会员卡",
+     "rankFirstRoas": "3.13",
+     "anomalyFirstType": "",
+     "anomalyFirstTitle": "",
+     "anomalyCountText": "0 条",
+     "sortKey": "spend",
+     "sortDir": "desc"
+    },
+    "summary": "当前查看：全部渠道 · 会员卡、品牌词 · 11月28日至28日",
+    "csvLines": 7,
+    "csvHead": "日期,计划,渠道,曝光,点击,花费(元),转化数,收入(元),ROAS"
+   },
+   "expected": {
+    "spend": "¥2,004.60",
+    "impressions": "73,243",
+    "conversions": "52",
+    "ctr": "1.90%",
+    "cpa": "¥38.55",
+    "roas": "3.73",
+    "rows_n": 6,
+    "csv_lines": 7,
+    "zero": false,
+    "funnel_channels": 3,
+    "loss_count": 0,
+    "rank_first_name": "会员卡",
+    "rank_first_roas": "3.13",
+    "roas_desc_first": "品牌词",
+    "roas_asc_first": "会员卡",
+    "budget_over": 0,
+    "budget_rows": 2,
+    "anomaly_n": 0,
+    "anomaly_first_type": "",
+    "rank_rows": 2,
+    "empty_blocks": 1,
+    "trend_svg": 1
+   }
+  },
+  "E_channel_only": {
+   "diag": {
+    "errors": [],
+    "resourceHosts": {
+     "127.0.0.1": 4
+    },
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "kpi": {
+     "spend": "¥40,098.61",
+     "impressions": "1,452,820",
+     "ctr": "1.95%",
+     "conversions": "982",
+     "cpa": "¥40.83",
+     "roas": "1.87"
+    },
+    "counts": {
+     "channelChips": 3,
+     "campaignChips": 6,
+     "trendSvg": 1,
+     "funnelChannels": 1,
+     "rankRows": 6,
+     "rankLossRows": 2,
+     "budgetRows": 6,
+     "budgetOver": 0,
+     "anomalyItems": 0,
+     "detailRows": 60,
+     "emptyBlocks": 1
+    },
+    "texts": {
+     "rankFirst": "新客拉新",
+     "rankFirstRoas": "0.86",
+     "anomalyFirstType": "",
+     "anomalyFirstTitle": "",
+     "anomalyCountText": "0 条",
+     "sortKey": "spend",
+     "sortDir": "desc"
+    },
+    "summary": "当前查看：信息流A · 全部计划 · 11月1日至10日",
+    "csvLines": 61,
+    "csvHead": "日期,计划,渠道,曝光,点击,花费(元),转化数,收入(元),ROAS"
+   },
+   "expected": {
+    "spend": "¥40,098.61",
+    "impressions": "1,452,820",
+    "conversions": "982",
+    "ctr": "1.95%",
+    "cpa": "¥40.83",
+    "roas": "1.87",
+    "rows_n": 60,
+    "csv_lines": 61,
+    "zero": false,
+    "funnel_channels": 1,
+    "loss_count": 2,
+    "rank_first_name": "新客拉新",
+    "rank_first_roas": "0.86",
+    "roas_desc_first": "品牌词",
+    "roas_asc_first": "夜宵",
+    "budget_over": 0,
+    "budget_rows": 6,
+    "anomaly_n": 0,
+    "anomaly_first_type": "",
+    "rank_rows": 6,
+    "empty_blocks": 1,
+    "trend_svg": 1
+   }
+  }
+ },
+ "interactions": {
+  "channel_toggle": {
+   "spend": "¥168,491.30",
+   "expected": "¥168,491.30",
+   "pressed": "false",
+   "ok": true
+  },
+  "sort_roas_desc": {
+   "first": "品牌词",
+   "roas": "4.68",
+   "expected_first": "品牌词",
+   "ok": true
+  },
+  "sort_roas_asc": {
+   "first": "新客拉新",
+   "expected_first": "新客拉新",
+   "ok": true
+  },
+  "csv": {
+   "lines": 541,
+   "head_ok": true,
+   "first_row": "2025-11-01,新客拉新,信息流A,44770,822,1235.67,23,894.84,0.72",
+   "expected_first": "2025-11-01,新客拉新,信息流A,44770,822,1235.67,23,894.84,0.72",
+   "ok": true
+  },
+  "tooltip": {
+   "tip": {
+    "hidden": false,
+    "text": "信息流A · 曝光 4,430,967 · 点击 86,776 · 转化 2,970"
+   },
+   "ok": true
+  }
+ },
+ "screenshots": {
+  "shot_1440.png": {
+   "width": 1440,
+   "height": 900,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "gray_stddev": 37.75,
+   "rendered": true
+  },
+  "shot_768.png": {
+   "width": 768,
+   "height": 1024,
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "gray_stddev": 39.32,
+   "rendered": true
+  },
+  "shot_390.png": {
+   "width": 390,
+   "height": 844,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "gray_stddev": 48.11,
+   "rendered": true
+  }
+ },
+ "checks": [
+  {
+   "name": "layout: all 22 required paths exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "data: 540 rows (6 campaigns x 3 channels x 30 days)",
+   "ok": true,
+   "detail": "540"
+  },
+  {
+   "name": "data: 18 rows per day",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: total spend CNY 290,788.34",
+   "ok": true,
+   "detail": "29078834"
+  },
+  {
+   "name": "data: total revenue CNY 621,606.51",
+   "ok": true,
+   "detail": "62160651"
+  },
+  {
+   "name": "data: exactly 2 zero-impression rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: exactly 1 high-spend zero-conversion row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: exactly 1 campaign-day over 105% of daily budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data: budget column constant per campaign",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "data.js rows == 540 and totals match CSV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "static: solution has zero http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A_full kpi.spend",
+   "ok": true,
+   "detail": "('¥290,788.34', '¥290,788.34')"
+  },
+  {
+   "name": "A_full kpi.impressions",
+   "ok": true,
+   "detail": "('10,602,168', '10,602,168')"
+  },
+  {
+   "name": "A_full kpi.ctr",
+   "ok": true,
+   "detail": "('2.08%', '2.08%')"
+  },
+  {
+   "name": "A_full kpi.conversions",
+   "ok": true,
+   "detail": "('7,979', '7,979')"
+  },
+  {
+   "name": "A_full kpi.cpa",
+   "ok": true,
+   "detail": "('¥36.44', '¥36.44')"
+  },
+  {
+   "name": "A_full kpi.roas",
+   "ok": true,
+   "detail": "('2.14', '2.14')"
+  },
+  {
+   "name": "A_full chips 3/6",
+   "ok": true,
+   "detail": "{'channelChips': 3, 'campaignChips': 6, 'trendSvg': 1, 'funnelChannels': 3, 'rankRows': 6, 'rankLossRows': 2, 'budgetRows': 6, 'budgetOver': 1, 'anomalyItems': 4, 'detailRows': 540, 'emptyBlocks': 0}"
+  },
+  {
+   "name": "A_full trend svg iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "A_full funnel channels",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "name": "A_full rank rows",
+   "ok": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "name": "A_full rank loss rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "A_full budget rows",
+   "ok": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "name": "A_full budget over count",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "A_full anomaly count",
+   "ok": true,
+   "detail": "(4, 4)"
+  },
+  {
+   "name": "A_full detail rows",
+   "ok": true,
+   "detail": "(540, 540)"
+  },
+  {
+   "name": "A_full empty blocks",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "A_full rank first name (sort=spend desc)",
+   "ok": true,
+   "detail": "('新客拉新', '新客拉新')"
+  },
+  {
+   "name": "A_full rank first roas",
+   "ok": true,
+   "detail": "('0.94', '0.94')"
+  },
+  {
+   "name": "A_full anomaly first type",
+   "ok": true,
+   "detail": "('conv', 'conv')"
+  },
+  {
+   "name": "A_full csv lines",
+   "ok": true,
+   "detail": "(541, 541)"
+  },
+  {
+   "name": "A_full no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "B_filtered no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B_filtered no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B_filtered kpi.spend",
+   "ok": true,
+   "detail": "('¥12,039.72', '¥12,039.72')"
+  },
+  {
+   "name": "B_filtered kpi.impressions",
+   "ok": true,
+   "detail": "('267,535', '267,535')"
+  },
+  {
+   "name": "B_filtered kpi.ctr",
+   "ok": true,
+   "detail": "('4.65%', '4.65%')"
+  },
+  {
+   "name": "B_filtered kpi.conversions",
+   "ok": true,
+   "detail": "('633', '633')"
+  },
+  {
+   "name": "B_filtered kpi.cpa",
+   "ok": true,
+   "detail": "('¥19.02', '¥19.02')"
+  },
+  {
+   "name": "B_filtered kpi.roas",
+   "ok": true,
+   "detail": "('4.06', '4.06')"
+  },
+  {
+   "name": "B_filtered chips 3/6",
+   "ok": true,
+   "detail": "{'channelChips': 3, 'campaignChips': 6, 'trendSvg': 1, 'funnelChannels': 1, 'rankRows': 2, 'rankLossRows': 0, 'budgetRows': 2, 'budgetOver': 0, 'anomalyItems': 0, 'detailRows': 30, 'emptyBlocks': 1}"
+  },
+  {
+   "name": "B_filtered trend svg iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "B_filtered funnel channels",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "B_filtered rank rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "B_filtered rank loss rows",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "B_filtered budget rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "B_filtered budget over count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "B_filtered anomaly count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "B_filtered detail rows",
+   "ok": true,
+   "detail": "(30, 30)"
+  },
+  {
+   "name": "B_filtered empty blocks",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "B_filtered rank first name (sort=spend desc)",
+   "ok": true,
+   "detail": "('到店团购', '到店团购')"
+  },
+  {
+   "name": "B_filtered rank first roas",
+   "ok": true,
+   "detail": "('4.78', '4.78')"
+  },
+  {
+   "name": "B_filtered anomaly first type",
+   "ok": true,
+   "detail": "('', '')"
+  },
+  {
+   "name": "B_filtered csv lines",
+   "ok": true,
+   "detail": "(31, 31)"
+  },
+  {
+   "name": "B_filtered no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "C_empty no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "C_empty no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "C_empty kpi.spend",
+   "ok": true,
+   "detail": "('¥0.00', '¥0.00')"
+  },
+  {
+   "name": "C_empty kpi.impressions",
+   "ok": true,
+   "detail": "('0', '0')"
+  },
+  {
+   "name": "C_empty kpi.ctr",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty kpi.conversions",
+   "ok": true,
+   "detail": "('0', '0')"
+  },
+  {
+   "name": "C_empty kpi.cpa",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty kpi.roas",
+   "ok": true,
+   "detail": "('—', '—')"
+  },
+  {
+   "name": "C_empty chips 3/6",
+   "ok": true,
+   "detail": "{'channelChips': 3, 'campaignChips': 6, 'trendSvg': 0, 'funnelChannels': 0, 'rankRows': 1, 'rankLossRows': 0, 'budgetRows': 0, 'budgetOver': 0, 'anomalyItems': 2, 'detailRows': 2, 'emptyBlocks': 4}"
+  },
+  {
+   "name": "C_empty trend svg iff data",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C_empty funnel channels",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "C_empty rank rows",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "C_empty rank loss rows",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "C_empty budget rows",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "C_empty budget over count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "C_empty anomaly count",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "C_empty detail rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "C_empty empty blocks",
+   "ok": true,
+   "detail": "(4, 4)"
+  },
+  {
+   "name": "C_empty rank first name (sort=spend desc)",
+   "ok": true,
+   "detail": "('', '')"
+  },
+  {
+   "name": "C_empty rank first roas",
+   "ok": true,
+   "detail": "('', '')"
+  },
+  {
+   "name": "C_empty anomaly first type",
+   "ok": true,
+   "detail": "('zero', 'zero')"
+  },
+  {
+   "name": "C_empty csv lines",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "name": "C_empty no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "D_single_day no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "D_single_day no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "D_single_day kpi.spend",
+   "ok": true,
+   "detail": "('¥2,004.60', '¥2,004.60')"
+  },
+  {
+   "name": "D_single_day kpi.impressions",
+   "ok": true,
+   "detail": "('73,243', '73,243')"
+  },
+  {
+   "name": "D_single_day kpi.ctr",
+   "ok": true,
+   "detail": "('1.90%', '1.90%')"
+  },
+  {
+   "name": "D_single_day kpi.conversions",
+   "ok": true,
+   "detail": "('52', '52')"
+  },
+  {
+   "name": "D_single_day kpi.cpa",
+   "ok": true,
+   "detail": "('¥38.55', '¥38.55')"
+  },
+  {
+   "name": "D_single_day kpi.roas",
+   "ok": true,
+   "detail": "('3.73', '3.73')"
+  },
+  {
+   "name": "D_single_day chips 3/6",
+   "ok": true,
+   "detail": "{'channelChips': 3, 'campaignChips': 6, 'trendSvg': 1, 'funnelChannels': 3, 'rankRows': 2, 'rankLossRows': 0, 'budgetRows': 2, 'budgetOver': 0, 'anomalyItems': 0, 'detailRows': 6, 'emptyBlocks': 1}"
+  },
+  {
+   "name": "D_single_day trend svg iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "D_single_day funnel channels",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "name": "D_single_day rank rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "D_single_day rank loss rows",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "D_single_day budget rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "D_single_day budget over count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "D_single_day anomaly count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "D_single_day detail rows",
+   "ok": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "name": "D_single_day empty blocks",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "D_single_day rank first name (sort=spend desc)",
+   "ok": true,
+   "detail": "('会员卡', '会员卡')"
+  },
+  {
+   "name": "D_single_day rank first roas",
+   "ok": true,
+   "detail": "('3.13', '3.13')"
+  },
+  {
+   "name": "D_single_day anomaly first type",
+   "ok": true,
+   "detail": "('', '')"
+  },
+  {
+   "name": "D_single_day csv lines",
+   "ok": true,
+   "detail": "(7, 7)"
+  },
+  {
+   "name": "D_single_day no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "E_channel_only no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E_channel_only no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E_channel_only kpi.spend",
+   "ok": true,
+   "detail": "('¥40,098.61', '¥40,098.61')"
+  },
+  {
+   "name": "E_channel_only kpi.impressions",
+   "ok": true,
+   "detail": "('1,452,820', '1,452,820')"
+  },
+  {
+   "name": "E_channel_only kpi.ctr",
+   "ok": true,
+   "detail": "('1.95%', '1.95%')"
+  },
+  {
+   "name": "E_channel_only kpi.conversions",
+   "ok": true,
+   "detail": "('982', '982')"
+  },
+  {
+   "name": "E_channel_only kpi.cpa",
+   "ok": true,
+   "detail": "('¥40.83', '¥40.83')"
+  },
+  {
+   "name": "E_channel_only kpi.roas",
+   "ok": true,
+   "detail": "('1.87', '1.87')"
+  },
+  {
+   "name": "E_channel_only chips 3/6",
+   "ok": true,
+   "detail": "{'channelChips': 3, 'campaignChips': 6, 'trendSvg': 1, 'funnelChannels': 1, 'rankRows': 6, 'rankLossRows': 2, 'budgetRows': 6, 'budgetOver': 0, 'anomalyItems': 0, 'detailRows': 60, 'emptyBlocks': 1}"
+  },
+  {
+   "name": "E_channel_only trend svg iff data",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "E_channel_only funnel channels",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "E_channel_only rank rows",
+   "ok": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "name": "E_channel_only rank loss rows",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "E_channel_only budget rows",
+   "ok": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "name": "E_channel_only budget over count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "E_channel_only anomaly count",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "E_channel_only detail rows",
+   "ok": true,
+   "detail": "(60, 60)"
+  },
+  {
+   "name": "E_channel_only empty blocks",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "E_channel_only rank first name (sort=spend desc)",
+   "ok": true,
+   "detail": "('新客拉新', '新客拉新')"
+  },
+  {
+   "name": "E_channel_only rank first roas",
+   "ok": true,
+   "detail": "('0.86', '0.86')"
+  },
+  {
+   "name": "E_channel_only anomaly first type",
+   "ok": true,
+   "detail": "('', '')"
+  },
+  {
+   "name": "E_channel_only csv lines",
+   "ok": true,
+   "detail": "(61, 61)"
+  },
+  {
+   "name": "E_channel_only no horizontal overflow (1440)",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "interaction: channel chip toggle updates KPI spend",
+   "ok": true,
+   "detail": "{'spend': '¥168,491.30', 'expected': '¥168,491.30', 'pressed': 'false', 'ok': True}"
+  },
+  {
+   "name": "interaction: reset restores full state",
+   "ok": true,
+   "detail": "¥290,788.34"
+  },
+  {
+   "name": "interaction: click ROAS header sorts desc; first row = highest ROAS",
+   "ok": true,
+   "detail": "品牌词"
+  },
+  {
+   "name": "interaction: second click sorts asc; first row = lowest ROAS",
+   "ok": true,
+   "detail": "新客拉新"
+  },
+  {
+   "name": "interaction: exported CSV header/first row/541 lines",
+   "ok": true,
+   "detail": "{'lines': 541, 'head_ok': True, 'first_row': '2025-11-01,新客拉新,信息流A,44770,822,1235.67,23,894.84,0.72', 'expected_first': '2025-11-01,新客拉新,信息流A,44770,822,1235.67,23,894.84,0.72', 'ok': True}"
+  },
+  {
+   "name": "interaction: tooltip appears over funnel card",
+   "ok": true,
+   "detail": "{'tip': {'hidden': False, 'text': '信息流A · 曝光 4,430,967 · 点击 86,776 · 转化 2,970'}, 'ok': True}"
+  },
+  {
+   "name": "viewport 1440x900: no horizontal overflow",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "viewport 1440x900: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((1440, 900), 37.75)"
+  },
+  {
+   "name": "viewport 768x1024: no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "viewport 768x1024: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((768, 1024), 39.32)"
+  },
+  {
+   "name": "viewport 390x844: no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "viewport 390x844: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((390, 844), 48.11)"
+  }
+ ],
+ "summary": {
+  "total": 138,
+  "passed": 138,
+  "failed": 0,
+  "all_passed": true
+ },
+ "environment": {
+  "python": "3.13.14",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "seed": 20261228,
+  "evidence_note": "browser checks run over http://127.0.0.1:8098 (solution/ as docroot)"
+ }
+}

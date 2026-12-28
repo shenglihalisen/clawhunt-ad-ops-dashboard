@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小满到店 · 2025 年 11 月信息流投放复盘</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">投</span>
+        <div>
+          <h1>小满到店 · 2025 年 11 月信息流投放复盘</h1>
+          <p class="subtitle">本地生活 SaaS · 6 个投放计划 × 3 个渠道 × 30 天（2025-11-01 至 2025-11-30）</p>
+        </div>
+      </div>
+      <span class="pill" id="data-badge">模拟数据 · 非真实投放账户</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="panel filters" aria-label="筛选条件">
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="渠道筛选">
+          <span class="filter-label" id="lbl-channels">渠道</span>
+          <div class="chips" id="channel-chips" aria-labelledby="lbl-channels"></div>
+          <button type="button" class="linkbtn" id="btn-all-channels">全选</button>
+        </div>
+        <div class="filter-group" role="group" aria-label="计划筛选">
+          <span class="filter-label" id="lbl-campaigns">计划</span>
+          <div class="chips" id="campaign-chips" aria-labelledby="lbl-campaigns"></div>
+          <button type="button" class="linkbtn" id="btn-all-campaigns">全选</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label" for="sel-from">起始日</label>
+          <select id="sel-from" aria-label="起始日期"></select>
+          <label class="filter-label" for="sel-to">结束日</label>
+          <select id="sel-to" aria-label="结束日期"></select>
+          <button type="button" class="btn ghost" id="btn-reset">重置筛选</button>
+          <button type="button" class="btn" id="export-csv">导出当前明细 CSV</button>
+        </div>
+        <p class="summary" id="filter-summary" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="核心指标">
+      <article class="kpi">
+        <span class="kpi-label">总花费</span>
+        <strong class="kpi-value" id="kpi-spend">—</strong>
+        <span class="kpi-sub" id="kpi-spend-sub">—</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">总曝光</span>
+        <strong class="kpi-value" id="kpi-impressions">—</strong>
+        <span class="kpi-sub" id="kpi-impressions-sub">—</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">点击率 CTR</span>
+        <strong class="kpi-value" id="kpi-ctr">—</strong>
+        <span class="kpi-sub" id="kpi-ctr-sub">点击 ÷ 曝光</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">转化数</span>
+        <strong class="kpi-value" id="kpi-conversions">—</strong>
+        <span class="kpi-sub" id="kpi-conversions-sub">—</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">转化成本 CPA</span>
+        <strong class="kpi-value" id="kpi-cpa">—</strong>
+        <span class="kpi-sub">花费 ÷ 转化数</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">ROAS</span>
+        <strong class="kpi-value" id="kpi-roas">—</strong>
+        <span class="kpi-sub" id="kpi-roas-sub">收入 ÷ 花费</span>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="card span-7" id="card-trend">
+        <header class="card-head">
+          <h2>每日花费与 ROAS 趋势</h2>
+          <span class="hint">柱 = 当日花费 · 折线 = 当日 ROAS（右轴）</span>
+        </header>
+        <div class="chart" id="trend" role="img" aria-label="每日花费与 ROAS 趋势图"></div>
+      </article>
+
+      <article class="card span-5" id="card-funnel">
+        <header class="card-head">
+          <h2>渠道漏斗：曝光 → 点击 → 转化</h2>
+          <span class="hint">各环节按全渠道最大值归一</span>
+        </header>
+        <div class="funnel" id="funnel"></div>
+      </article>
+
+      <article class="card span-7" id="card-rank">
+        <header class="card-head">
+          <h2>计划效果排行</h2>
+          <span class="hint">点击表头切换排序 · ROAS &lt; 1.00 记为亏损</span>
+        </header>
+        <div class="table-wrap">
+          <table id="rank-table">
+            <thead>
+              <tr>
+                <th scope="col">计划</th>
+                <th scope="col" class="num sortable" data-sort="spend">花费</th>
+                <th scope="col" class="num sortable" data-sort="ctr">CTR</th>
+                <th scope="col" class="num sortable" data-sort="cvr">CVR</th>
+                <th scope="col" class="num sortable" data-sort="cpa">CPA</th>
+                <th scope="col" class="num sortable" data-sort="roas">ROAS</th>
+                <th scope="col" class="num">状态</th>
+              </tr>
+            </thead>
+            <tbody id="rank-body"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card span-5" id="card-budget">
+        <header class="card-head">
+          <h2>计划预算消耗</h2>
+          <span class="hint">预算 = 日预算 × 所选天数 · 超 105% 记超支</span>
+        </header>
+        <div class="budget" id="budget"></div>
+      </article>
+
+      <article class="card span-5" id="card-anomaly">
+        <header class="card-head">
+          <h2>异常提示</h2>
+          <span class="hint" id="anomaly-count">0 条</span>
+        </header>
+        <ol class="anomaly" id="anomaly"></ol>
+      </article>
+
+      <article class="card span-7" id="card-detail">
+        <header class="card-head">
+          <h2>投放明细</h2>
+          <span class="hint">当前筛选条件下的 日期 × 计划 × 渠道 行</span>
+        </header>
+        <div class="table-wrap short">
+          <table id="detail-table">
+            <thead>
+              <tr>
+                <th scope="col">日期</th>
+                <th scope="col">计划</th>
+                <th scope="col">渠道</th>
+                <th scope="col" class="num">曝光</th>
+                <th scope="col" class="num">点击</th>
+                <th scope="col" class="num">花费</th>
+                <th scope="col" class="num">转化</th>
+                <th scope="col" class="num">收入</th>
+                <th scope="col" class="num">ROAS</th>
+              </tr>
+            </thead>
+            <tbody id="detail-body"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>小满到店 · 2025 年 11 月信息流投放复盘 — 演示题参考实现。全部数据为合成模拟数据（seed 20261228），不代表任何真实广告账户投放结果。</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

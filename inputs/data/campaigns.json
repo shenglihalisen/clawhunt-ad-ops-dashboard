@@ -1,0 +1,42 @@
+{
+  "seed": 20261228,
+  "month": "2025-11",
+  "days": 30,
+  "campaigns": [
+    {
+      "id": "C1",
+      "name": "新客拉新",
+      "daily_budget_cents": 300000
+    },
+    {
+      "id": "C2",
+      "name": "到店团购",
+      "daily_budget_cents": 250000
+    },
+    {
+      "id": "C3",
+      "name": "会员卡",
+      "daily_budget_cents": 150000
+    },
+    {
+      "id": "C4",
+      "name": "下午茶",
+      "daily_budget_cents": 120000
+    },
+    {
+      "id": "C5",
+      "name": "夜宵",
+      "daily_budget_cents": 90000
+    },
+    {
+      "id": "C6",
+      "name": "品牌词",
+      "daily_budget_cents": 60000
+    }
+  ],
+  "channels": [
+    "信息流A",
+    "信息流B",
+    "搜索"
+  ]
+}
